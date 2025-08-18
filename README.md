@@ -24,7 +24,7 @@ The core window shell. It’s a movable, optionally resizable window component t
 A full resume rendered inside a scrollable app window. Shows my academic background, work experience, and skills — but styled to fit right into the OS. Built using basic layout components, scroll containers, and responsive typography.
 
 ### `ProjectGalleryApp.tsx`
-This one’s a bit of a beast. It showcases selected projects in a rotating carousel, with fullscreen image modals and per-project navigation. Each image supports captions, click-to-zoom, and smooth transitions. There's a lot of conditional rendering and indexed state management here.
+This one’s a bit of a monster. It showcases selected projects in a rotating carousel, with fullscreen image modals and per-project navigation. Each image supports captions, click-to-zoom, and smooth transitions. There's a lot of conditional rendering and indexed state management here.
 
 ### `Experience.tsx`
 The most data-heavy component. It renders my entire job and teaching history using a sticky year-based side nav and a timeline-style scroll viewer. IntersectionObservers detect which year is currently in view and highlight it in the side panel. It also shows each experience with custom bullets, and visual identity.
